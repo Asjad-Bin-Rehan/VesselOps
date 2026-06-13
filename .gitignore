@@ -1,0 +1,102 @@
+# ==========================================
+# Dependencies & Package Managers
+# ==========================================
+node_modules/
+.pnpm-store/
+.yarn/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Next.js (SSR) Specifics
+# ==========================================
+.next/
+out/
+.docusaurus/
+
+# Serverless / Next.js build trace files
+*.nft.json
+
+# ==========================================
+# Express.js & General Backend Specifics
+# ==========================================
+dist/
+build/
+lib/
+*.esm.js
+
+# Database / SQLite local instances
+*.db
+*.db-journal
+
+# ==========================================
+# Environment Variables & Secrets (CRITICAL)
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+.env.*
+!.env.example
+
+# ==========================================
+# Monorepo Tooling & Caches
+# ==========================================
+.turbo/
+.nx/
+.lerna/
+.cache/
+.eslintcache
+.stylelintcache
+
+# ==========================================
+# Operating System & IDE Files
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ==========================================
+# SQLite Databases & Local Engines
+# ==========================================
+# Exclude the primary database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Exclude temporary transaction journals
+*.db-journal
+*.sqlite-journal
+*.sqlite3-journal
+
+# Exclude Write-Ahead Log (WAL) files
+*.db-wal
+*.sqlite-wal
+*.sqlite3-wal
+
+# Exclude Shared Memory files
+*.db-shm
+*.sqlite-shm
+*.sqlite3-shm
+
+# ==========================================
+# PDF Files
+# ==========================================
+# Ignore all files inside the uploads directory
+uploads/*
+
+# But do not ignore the .gitkeep file so the folder structure stays on Git
+!uploads/.gitkeep
